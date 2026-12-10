@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BX Commando Droid | Project</title>
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/project.css" />
+  </head>
+  <body>
+    <section id="project-hero">
+      <img
+        src="../images/projects/bxcommando/main.png"
+        alt="BX COMMANDO DROID main render"
+      />
+      <div class="container hero-text">
+        <a class="back-link" href="../index.html#featured-projects"
+          >&larr; Back to projects</a
+        >
+        <h1>BX COMMANDO DROID</h1>
+        <p class="tagline">
+          A game-ready, fully rigged 3D character model of a Star Wars BX
+          commando droid, built from scratch in Blender.
+        </p>
+        <div class="project-skills"></div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container" id="project-content">
+        <section id="quick-facts">
+          <dl class="quick-facts">
+            <div>
+              <dt>My Roles</dt>
+              <dd>
+                3D Modeler<br />Texture &amp; Materials Artist<br />Rigger
+              </dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Dec 2025</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>Solo project</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Blender, Unreal Engine 5</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Asset complete, project paused</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="summary">
+          <h2>Summary</h2>
+          <p></p>
+        </section>
+
+        <section id="goals">
+          <h2>Goals &amp; Challenges</h2>
+          <div class="split">
+            <div>
+              <p>
+                I loved EA's Star Wars Battlefront II, so I started a personal
+                project to build my own Battlefront III. The first step was a
+                single character asset, the BX commando droid. My goal was a
+                model that was detailed enough for a modern game, with a
+                triangle count inside the range used for AAA hero characters
+                (80,000 to 150,000). The biggest challenge was texturing. I
+                couldn't pay for Adobe Substance Painter, so I built my own
+                materials in Blender and baked them into textures.
+              </p>
+              <ul>
+                <li>
+                  <strong>Hard-surface modeling:</strong> Built the droid part
+                  by part from reference images, using primitive shapes, boolean
+                  cuts, and vertex editing to add detail.
+                </li>
+                <li>
+                  <strong>Custom materials and baking:</strong> Made procedural
+                  materials in Blender and baked them to normal, roughness, and
+                  metallic textures. Fixing UV texture bleeding was the hardest
+                  part.
+                </li>
+                <li>
+                  <strong>Triangle budget:</strong> Finished the model at 84,273
+                  triangles, inside my AAA hero character target.
+                </li>
+              </ul>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/bxcommando/main2.png"
+                alt="The finished BX commando droid model"
+              />
+              <figcaption>
+                The finished, textured BX commando droid. Low lighting
+                enviornment to show the emission textures
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="contributions">
+          <h2>My Contributions</h2>
+          <p>
+            This was a solo project, and I did every step of the asset pipeline
+            myself: reference research, modeling, materials, UV unwrapping,
+            texture baking, rigging, animation, and export to Unreal Engine 5.
+          </p>
+          <br />
+          <p>
+            I modeled the droid in Blender one body part at a time, starting
+            with the head and ending with the foot. I then joined the parts,
+            made my own materials, unwrapped the UVs, and baked the materials
+            into game textures. I rigged the finished model, animated it by
+            hand, and exported it to Unreal Engine 5.
+          </p>
+        </section>
+
+        <section id="process">
+          <h2>Development Process</h2>
+
+          <div class="split">
+            <div>
+              <h3>Step 1: Reference and Modeling</h3>
+              <p>
+                I began by collecting reference images, as with any model. I
+                started with the head and built each body part from simple
+                primitive shapes. To add detail, I used boolean cuts and vertex
+                editing, then moved on to the next part. When every part was
+                done, I joined them into one model.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/bxcommando/develop1.png"
+                alt="The droid's head modeled from primitive shapes in Blender"
+              />
+              <figcaption>
+                Early modeling in Blender, built from primitive shapes
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split reverse">
+            <div>
+              <h3>Step 2: Materials, UVs, and Export</h3>
+              <p>
+                Once the model was complete, I built the materials and checked
+                that they looked right before unwrapping the UVs and baking the
+                textures. After that, I rigged and animated the droid and
+                exported it to Unreal Engine 5.
+              </p>
+              <p>
+                Baking is where I ran into trouble. The UV shapes were small and
+                the colors bled into each other. The UV island spacing was fine,
+                and the setting that fixed it was the bake margin type.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/bxcommando/develop2.png"
+                alt="The droid's UV layout and baked textures"
+              />
+              <figcaption>The UV layout and baked textures</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>Tools &amp; Workflow</h2>
+          <div class="split">
+            <figure class="project-figure">
+              <img
+                src="../images/projects/bxcommando/editor1.gif"
+                alt="Editor screenshot"
+              />
+              <figcaption>The droid open in Blender, being animated</figcaption>
+            </figure>
+            <div>
+              <p>
+                I did all of the modeling, materials, UV unwrapping, baking,
+                rigging, and animation in Blender, then exported to Unreal
+                Engine 5. Since I couldn't afford Substance Painter, I made my
+                materials with Blender's own tools and baked color, roughness,
+                and metallic maps from them.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <p>
+            The droid is finished: a fully textured, rigged, game-ready model at
+            84,273 triangles, imported into Unreal Engine 5. I took a break from
+            making these models. I planned to keep building the Battlefront III
+            project once I had a team, but EA has since announced its own
+            Battlefront 3, so I gave up the idea.
+          </p>
+        </section>
+
+        <section id="learned">
+          <h2>What I Learned</h2>
+          <ul>
+            <li>
+              <strong>UV padding and texture bleeding:</strong> I learned how UV
+              unwrapping works and why spacing and margins matter. Small UV
+              shapes made colors bleed into each other, and I fixed it by
+              changing the bake margin type.
+            </li>
+            <li>
+              <strong>Making my own materials:</strong> Without Substance
+              Painter, I learned to build materials in Blender and bake them
+              into normal, roughness, and metallic textures myself.
+            </li>
+            <li>
+              <strong>Animation:</strong> Animating by hand was hard, but doing
+              it taught me how a model's rig and animation work together before
+              they reach a game engine.
+            </li>
+          </ul>
+        </section>
+        <section id="future">
+          <h2>Future Designs</h2>
+          <p>
+            I'm not planning to continue this project. With EA's own Battlefront
+            3 announced, the droid stays as a finished asset and a record of the
+            full pipeline I taught myself.
+          </p>
+        </section>
+        <section id="links">
+          <h2>Links</h2>
+          <div class="project-links">
+            <p>No public demo or source files available.</p>
+            <a href="../index.html#featured-projects">More Projects</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="../JS/loadProject.js"></script>
+  </body>
+</html>

@@ -154,6 +154,7 @@ a:active {
   background-color: #111;
   transition: var(--transition-fast);
   color: #bbb;
+  position: relative;
 }
 .project-grid:hover {
   box-shadow: 0 0 3rem #ffffff33;
@@ -188,7 +189,12 @@ a:active {
 }
 .project-grid > div {
   padding: 1rem;
-  z-index: 1;
+  position: absolute;
+  inset: 0;
+  left: 50%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
 }
 .project-grid > div > p {
   padding-top: 1rem;
@@ -213,7 +219,7 @@ a:active {
 }
 .skill-word:hover {
   background-color: var(--hover-color);
-  cursor: default;
+  cursor: pointer;
 }
 #featured-projects .container {
   background-color: var(--surface-translucent);
@@ -328,6 +334,9 @@ footer ul li {
   }
   .project-grid {
     grid-template-columns: 20% 1fr;
+  }
+  .project-grid > div {
+    left: 20%;
   }
   #about-me {
     width: 100%;

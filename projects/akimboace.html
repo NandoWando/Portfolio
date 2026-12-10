@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akimbo Ace | Project</title>
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/project.css" />
+  </head>
+  <body>
+    <section id="project-hero">
+      <img
+        src="../images/projects/akimboace/main.png"
+        alt="AKIMBO ACE main screenshot"
+      />
+      <div class="container hero-text">
+        <a class="back-link" href="../index.html#featured-projects"
+          >&larr; Back to projects</a
+        >
+        <h1>AKIMBO ACE</h1>
+        <p class="tagline">
+          A top-down action shooter where players race a countdown timer to
+          clear every enemy in the level.
+        </p>
+        <div class="project-skills"></div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container" id="project-content">
+        <section id="quick-facts">
+          <dl class="quick-facts">
+            <div>
+              <dt>My Roles</dt>
+              <dd>UI Programmer<br />Environment Artist</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Jan 2026 to Apr 2026</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>4 people</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>C#, MonoGame, Visual Studio</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Completed as a class project</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="summary">
+          <h2>Summary</h2>
+          <p></p>
+        </section>
+
+        <section id="goals">
+          <h2>Goals &amp; Challenges</h2>
+          <div class="split">
+            <div>
+              <p>
+                Akimbo Ace was the end-of-semester project for IGME 106, where
+                we learned C# and MonoGame. Our team of four built an action
+                shooter in which players race a countdown timer to clear every
+                enemy. Amber designed the Characters and Weapons, I developed
+                the UI and Environment, Ricardo programmed the gameplay, and
+                Teddy handled audio and level design. The biggest challenge was
+                the level editor. MonoGame has no built-in UI tools, so I had to
+                build the windows, buttons, and tile selection from scratch.
+              </p>
+              <ul>
+                <li>
+                  <strong>Menus and level select:</strong> Designed and
+                  programmed the animated main menu and a paged level select
+                  that shows each level's title, details, completion status, and
+                  personal best time.
+                </li>
+                <li>
+                  <strong>Gameplay HUD:</strong> Built a HUD that shows the
+                  remaining time and enemy kills, so players always know how
+                  many enemies are left and how long they have to clear them.
+                </li>
+                <li>
+                  <strong>Level editor interface:</strong> Built the editor's
+                  windows and buttons for creating, saving, loading, and
+                  deleting levels, plus panels for choosing walls, floors,
+                  doors, furniture, and actors.
+                </li>
+              </ul>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/akimboace/main2.png"
+                alt="Akimbo Ace gameplay with the timer and kill counter"
+              />
+              <figcaption>
+                A level in progress, with the timer and kill counter in the HUD
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="contributions">
+          <h2>My Contributions</h2>
+          <p>
+            I designed the UI, the HUD, and the environment art, including the
+            walls, floors, and furniture used in the Training and Bank levels.
+          </p>
+          <br />
+          <p>
+            In MonoGame, I wrote the whole UI system in C#, including my own
+            Button, Container, and TextBox classes. The text boxes handle typing
+            and number-only input, and the containers have scroll bars. With
+            these I built the main menu, the level select, the pause, win, and
+            game over screens, and the in-game HUD.
+          </p>
+          <br />
+          <p>
+            I also built the level editor's interface. It has windows for
+            creating a level (name, time limit, and map size), saving,
+            overwriting, loading, deleting, and editing level settings. It
+            checks the player's input before saving, for example that a level
+            has a valid name, at least one enemy, and a player spawn point.
+            Teddy built the editor's scroll-wheel zoom and click-drag panning.
+          </p>
+        </section>
+
+        <section id="process">
+          <h2>Development Process</h2>
+          <div class="split">
+            <div>
+              <h3>Step 1: Menus, Level Select, and HUD</h3>
+              <p>
+                I started with the title screen and then built the level select.
+                Both were solo work inside the UI manager. The first time I
+                actually began development with my team was with Amber and
+                Ricardo on the gameplay HUD. They had to show me the information
+                their systems produced, like the enemy count and the time limit.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/akimboace/develop1.png"
+                alt="Akimbo Ace level select screen"
+              />
+              <figcaption>The level select screen</figcaption>
+            </figure>
+          </div>
+
+          <div class="split reverse">
+            <div>
+              <h3>Step 2: The Level Editor and Playtesting</h3>
+              <p>
+                Last, I built the level editor with Teddy. He made the zooming
+                and panning, and I built the interface. My first version was
+                hard to navigate, and playtesters had trouble finding their way
+                around it. I redesigned it into separate windows for creating,
+                saving, loading, and editing levels, each with its own confirm
+                button, so every task has its own screen instead of competing
+                for space in one.
+              </p>
+              <p>
+                Playtesters also showed us a problem with the gameplay. Most
+                didn't realize they could scroll to change the direction of the
+                character's arms, so we kept the game a straight action shooter.
+                I removed the angle crosshair from the HUD, and the team made
+                the levels faster, with more enemies and less tricky aiming.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/akimboace/develop2.png"
+                alt="The Akimbo Ace level editor with its side windows"
+              />
+              <figcaption>
+                The level editor, with its menu windows open
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>Tools &amp; Workflow</h2>
+          <div class="split">
+            <figure class="project-figure">
+              <img
+                src="../images/projects/akimboace/editor1.png"
+                alt="Editor screenshot"
+              />
+              <figcaption>The UI manager code in Visual Studio</figcaption>
+            </figure>
+            <div>
+              <p>
+                We wrote the game in C# using MonoGame in Visual Studio. I had
+                to build things like windows and buttons myself, making the
+                framework feel old school and low level compared to an engine
+                like Unreal Engine 5. Levels, including the 10 default ones, are
+                stored in a JSON file that the editor writes with StreamWriter
+                and the game reads back.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <p>
+            We finished Akimbo Ace with two chapters, Training and Bank, 10
+            default levels, and a level editor that lets players build and save
+            their own. The team earned an excellent grade. The game isn't hosted
+            publicly, so the screenshots above show it running.
+          </p>
+        </section>
+
+        <section id="learned">
+          <h2>What I Learned</h2>
+          <ul>
+            <li>
+              <strong>Learning C# and MonoGame:</strong> C# was quick to pick up
+              because it's so similar to Java. MonoGame taught me how a
+              low-level framework works, since I had to build UI tools that an
+              engine would normally give me.
+            </li>
+            <li>
+              <strong>Building tools for other people:</strong> The level editor
+              was hard to navigate for the playtesters that tried it. Splitting
+              it into windows made it much easier to use, which showed me how
+              much the interface matters in a tool.
+            </li>
+            <li>
+              <strong>Connecting my work to my team:</strong> The HUD depended
+              on Ricardo's gameplay code and the level editor depended on
+              Teddy's level design, so I learned to build UI that works with
+              other people's systems instead of building it my own way.
+            </li>
+          </ul>
+        </section>
+        <section id="future">
+          <h2>Future Designs</h2>
+          <p>
+            Akimbo Ace was a semester project, and our team closed it out after
+            it was graded. Looking back, the biggest lesson is to put the level
+            editor in front of players sooner. Its navigation problems only
+            showed up after playtesting, and earlier testing would have let me
+            fix them earlier. I'm not planning to continue the project, but I'm
+            applying that lesson to my current ones.
+          </p>
+        </section>
+        <section id="links">
+          <h2>Links</h2>
+          <div class="project-links">
+            <a href="https://www.youtube.com/watch?v=mQ_pSY2YX-Q">Video Demo</a>
+            <a href="../index.html#featured-projects">More Projects</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="../JS/loadProject.js"></script>
+  </body>
+</html>

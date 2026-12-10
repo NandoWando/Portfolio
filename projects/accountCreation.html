@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account Creation | Project</title>
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/project.css" />
+  </head>
+  <body>
+    <section id="project-hero">
+      <img
+        src="../images/projects/accountCreation/main.png"
+        alt="ACCOUNT CREATION main screenshot"
+      />
+      <div class="container hero-text">
+        <a class="back-link" href="../index.html#featured-projects"
+          >&larr; Back to projects</a
+        >
+        <h1>ACCOUNT CREATION</h1>
+        <p class="tagline">
+          A web application where users can create an account to save progress
+          on any future game I develop.
+        </p>
+        <div class="project-skills"></div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container" id="project-content">
+        <section id="quick-facts">
+          <dl class="quick-facts">
+            <div>
+              <dt>My Roles</dt>
+              <dd>Software Developer<br />Website Developer</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Oct 2026 to Today</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Visual Studio Code</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Creating profile form</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="summary">
+          <h2>Summary</h2>
+          <p></p>
+        </section>
+
+        <section id="goals">
+          <h2>Goals &amp; Challenges</h2>
+          <div class="split">
+            <div>
+              <p>
+                The goal of this project was to build an account system for
+                LeechLab, so players can save their progress across any game I
+                make. It started with Tackle Tanks: I didn't want players to be
+                able to edit their own coins, so progress had to be stored on a
+                server I control. The biggest challenge was storing user data
+                safely, which meant teaching myself SQL and designing a sign-up
+                flow that couldn't be easily abused.
+              </p>
+              <ul>
+                <li>
+                  <strong>Sign-in, creation, and recovery:</strong> Built a
+                  single page that moves between sign in, account creation,
+                  email verification, and password reset, with clear inline
+                  errors for every rule a username, email, or password must
+                  meet.
+                </li>
+                <li>
+                  <strong>Email verification:</strong> Sends a 6-digit code
+                  through Resend. Codes expire, and three wrong guesses lock the
+                  attempt. The account is created only after the email is
+                  verified, so mistyped or fake emails never reach the database.
+                </li>
+                <li>
+                  <strong>Secure storage:</strong> Built a Node.js server that
+                  validates every field, only accepts requests from my website,
+                  and stores accounts in SQLite with bcrypt-hashed passwords.
+                </li>
+              </ul>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/accountCreation/main2.png"
+                alt="LeechLab create account page"
+              />
+              <figcaption>The LeechLab account creation page</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="contributions">
+          <h2>My Contributions</h2>
+          <p>
+            This is a solo project, and I built it from front to back, including
+            the design, the front end, the server, and the database.
+          </p>
+          <br />
+          <p>
+            On the front end, I wrote the HTML, CSS, and JavaScript for every
+            screen: sign in, account creation, verification code entry, and
+            password reset. The verification boxes move to the next digit
+            automatically, accept only numbers, and support backspace between
+            boxes. Passwords have show and hide toggles, and each rule has its
+            own error message.
+          </p>
+          <br />
+          <p>
+            On the back end, I wrote a Node.js server that checks where each
+            request came from, validates the data, checks the database for taken
+            usernames and emails, hashes passwords with bcrypt, and sends
+            verification emails with Resend. I taught myself SQL for this
+            project and used SQLite to store accounts. I'm now building the user
+            profile, where players can change their username, email, and
+            password and view their progress.
+          </p>
+        </section>
+
+        <section id="process">
+          <h2>Development Process</h2>
+
+          <div class="split">
+            <div>
+              <h3>Step 1: A Reason to Build It</h3>
+              <p>
+                I was working on the LeechLab landing page when I returned to
+                Tackle Tanks, where my next task was connecting the website to
+                the game. I realized players could edit their own coins if
+                progress was stored on their computers. To fix that, progress
+                had to live on a server, which meant I needed accounts. That
+                became this project.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/accountCreation/develop1.png"
+                alt="The sign-in, create account, and verification screens"
+              />
+              <figcaption>
+                The sign-in, account creation, and verification screens
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split reverse">
+            <div>
+              <h3>Step 2: Front End, Then the Server</h3>
+              <p>
+                I built the whole front end first, then taught myself SQL. I
+                already knew Node.js, but I hadn't stored data safely before.
+                The server follows a strict order: it checks the request came
+                from my website, validates the input, checks for duplicate
+                usernames and emails, hashes the password, and emails a
+                verification code. A separate function checks the code, and only
+                then is the account created.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/accountCreation/develop2.png"
+                alt="Reset password email sent by Resend"
+              />
+              <figcaption>
+                A reset password email sent through Resend
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>Tools &amp; Workflow</h2>
+          <div class="split">
+            <figure class="project-figure">
+              <img
+                src="../images/projects/accountCreation/editor1.png"
+                alt="Editor screenshot"
+              />
+              <figcaption>The account front-end code in VS Code</figcaption>
+            </figure>
+            <div>
+              <p>
+                I wrote everything in VS Code. The front end uses plain HTML,
+                CSS, and JavaScript. The server runs on Node.js and stores data
+                in SQLite through the better-sqlite3 library. I used bcrypt to
+                hash passwords and Resend to deliver verification and
+                password-reset emails.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <p>
+            The account system works in testing. I can create an account,
+            receive the verification email, and sign in. It isn't public yet,
+            because I still need a finished game and the main LeechLab website
+            to test it with, and the user profile page is still being built.
+            Once connected, the same sign-in can serve every game I make.
+          </p>
+        </section>
+
+        <section id="learned">
+          <h2>What I Learned</h2>
+          <ul>
+            <li>
+              <strong>Storing data safely:</strong> I taught myself SQL and
+              learned how to store accounts securely, including hashing
+              passwords so the real password is never saved.
+            </li>
+            <li>
+              <strong>Never trust the browser:</strong> The page only does light
+              checks. The server re-checks everything, because anything running
+              on a player's computer can be changed. That same idea is what
+              started the project.
+            </li>
+            <li>
+              <strong>Designing for reuse:</strong> The sign-in page takes a
+              destination in its link and sends the player back there with a
+              session, so every future game can share one account.
+            </li>
+          </ul>
+        </section>
+        <section id="future">
+          <h2>Future Designs</h2>
+          <p>
+            Next, I'll finish the user profile page, where players can change
+            their username, email, and password and see their progress. After
+            that, I'll connect the account system to the main LeechLab website
+            and to Tackle Tanks, so coins and progress are saved on the server,
+            then test the whole system with real players before a public launch.
+          </p>
+        </section>
+        <section id="links">
+          <h2>Links</h2>
+          <div class="project-links">
+            <p>No public demo or Source code yet :/</p>
+            <a href="../index.html#featured-projects">More Projects</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="../JS/loadProject.js"></script>
+  </body>
+</html>

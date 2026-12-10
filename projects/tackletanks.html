@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tackle Tanks | Project</title>
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/project.css" />
+  </head>
+  <body>
+    <section id="project-hero">
+      <img
+        src="../images/projects/tackletanks/main.png"
+        alt="TACKLE TANKS main screenshot"
+      />
+      <div class="container hero-text">
+        <a class="back-link" href="../index.html#featured-projects"
+          >&larr; Back to projects</a
+        >
+        <h1>TACKLE TANKS</h1>
+        <p class="tagline">
+          This multiplayer tank shooter is a game where players fight in a team
+          PvP enviornment to complete objectives.
+        </p>
+        <div class="project-skills">
+          <span class="skill-word">Multiplayer</span
+          ><span class="skill-word">Server Programming</span
+          ><span class="skill-word">Website Development</span>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container" id="project-content">
+        <section id="quick-facts">
+          <dl class="quick-facts">
+            <div>
+              <dt>My Roles</dt>
+              <dd>
+                Designer<br />UI Programmer<br />Server Programmer<br />Website
+                Developer
+              </dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Jan 2024 to Today</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>2 people</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Godot, Visual Studio Code, Turbowarp</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Working on Version 3</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="summary">
+          <h2>Summary</h2>
+          <p></p>
+        </section>
+
+        <section id="goals">
+          <h2>Goals &amp; Challenges</h2>
+          <div class="split">
+            <div>
+              <p>
+                The goal of this project was to build our first multiplayer game
+                that people could join online instantly, with no downloads. The
+                biggest challenge was online connections. Ricardo, the gameplay
+                developer, built the in-game host/peer networking. I built
+                everything players use to find and join a game: the landing
+                page, the server list, and the signaling server behind them.
+              </p>
+              <ul>
+                <li>
+                  <strong>Landing page and server list:</strong> Designed and
+                  built the site in HTML/CSS/JS. Players pick Quick Play, Host
+                  Game, or browse a live list showing each server's name, player
+                  count, and ping, with a detail panel for its rules.
+                </li>
+                <li>
+                  <strong>Signaling server:</strong> Wrote a Node.js WebSocket
+                  server (that will be hosted on Google Cloud) that tracks
+                  active games and relays the connection handshake so players
+                  link up directly.
+                </li>
+                <li>
+                  <strong>Host settings and private games:</strong> Added a form
+                  where hosts set the title, map, game mode, bots, and max
+                  players. Private servers are protected by an auto-generated
+                  password the server verifies before anyone joins.
+                </li>
+              </ul>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/tackletanks/main2.png"
+                alt="Napalm tank shooting in the Tropical map"
+              />
+              <figcaption>Napalm tank shooting in the Tropical map</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="contributions">
+          <h2>My Contributions</h2>
+          <p>
+            My main contributions is the art, the UI, the systems that set up
+            each match, the visual effects, and everything players use to find
+            and join a game.
+          </p>
+          <br />
+          <p>
+            I created every visual asset in the game: 15 tank designs with
+            animated tracks and wrecks, 5+ map themes with 120+ environment
+            objects, ability icons and effects, projectiles, particles, custom
+            cursors, and the full menu system. I drew all of it as SVG vector
+            art in TurboWarp, which let me build layered, color-tintable sprites
+            that stay sharp at any size.
+          </p>
+          <br />
+          <p>
+            In Godot, I programmed the UI and HUD, map spawning, player
+            spawning, and the start-of-match setup that controls what the player
+            sees when a game begins. I built about 30 GPUParticles effects,
+            including explosions, flamethrowers, acid, electricity, and smoke. I
+            also wrote a custom heat-haze shader that warps the screen around
+            fire, along with the fire system that lets flames spread from object
+            to object.
+          </p>
+          <br />
+          <p>
+            Outside the game itself, I'm building the website and landing page,
+            the server list, and the host settings form, along with the Node.js
+            signaling server, built to run on Google Cloud, that connects
+            players together.
+          </p>
+        </section>
+
+        <section id="process">
+          <h2>Development Process</h2>
+
+          <div class="split">
+            <div>
+              <h3>Step 1: Three Generations</h3>
+              <p>
+                Tackle Tanks began as a Scratch project that Ricardo made when
+                he was just getting started programming. It was rough, and I
+                wasn't part of it yet. For Version 2, I helped him rebuild it in
+                Construct 3, and my art replaced everything. For Version 3, we
+                moved to Godot. I taught Ricardo the engine, created all of the
+                art, and we decided to host our own servers for the first time.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/tackletanks/develop1.png"
+                alt="Tackle Tanks in Scratch, Construct 3, and Godot, side by side"
+              />
+              <figcaption>
+                Version 1 (Scratch), Version 2 (Construct 3), and Version 3
+                (Godot)
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split reverse">
+            <div>
+              <h3>Step 2: Building Version 3</h3>
+              <p>
+                I started with the tanks and projectiles while Ricardo built
+                movement, shooting, and core gameplay. After creating the basic
+                player art, I moved on to creating the map assets and then
+                actually spawning the objects in the game. After that was
+                complete, I made all of the ability UI and the first HUD. Once
+                Ricardo was finished with multiplayer syncing, I started to
+                build the signaling server and website that connect players to
+                the game.
+              </p>
+              <p>
+                We're now finishing the abilities and the website. After that
+                come the game modes (team deathmatch and capture the base), the
+                pre-match and post-match screens (leaderboards and map voting),
+                and then a full playtest. We already have 15 people lined up to
+                test it.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/tackletanks/develop2.png"
+                alt="Tank art in TurboWarp"
+              />
+              <figcaption>
+                The tank art library in TurboWarp. This specific sprite is part
+                of the gun for the Recon tank.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>Tools &amp; Workflow</h2>
+          <div class="split">
+            <figure class="project-figure">
+              <img
+                src="../images/projects/tackletanks/editor1.png"
+                alt="Editor screenshot"
+              />
+              <figcaption>The Tackle Tanks project open in Godot</figcaption>
+            </figure>
+            <div>
+              <p>
+                I used TurboWarp to draw all of the game's art as SVG vector
+                sprites, and Godot to build the game itself, including the UI,
+                spawning systems, particles, and shaders. I wrote the website
+                and the Node.js signaling server in VS Code. Ricardo and I share
+                the project through a GitHub repository using GitHub Desktop,
+                which lets us work on different parts of the game at the same
+                time without overwriting each other. The server code is being
+                prepared to run on Google Cloud hosting.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <p>
+            Tackle Tanks Version 3 is still in development, but the foundation
+            is in place. All of the tank, projectile, map, and ability art is
+            complete, and the HUD and core gameplay are working. The biggest
+            milestone so far is online connectivity. I can join Ricardo's game
+            from a separate computer, which proves the multiplayer approach
+            works, but starting, ending, and choosing games is still being
+            figured out. The website and the game aren't connected yet, and the
+            game modes are still being built. The previous version remains
+            playable while we finish Version 3.
+          </p>
+        </section>
+
+        <section id="learned">
+          <h2>What I Learned</h2>
+          <div class="split">
+            <ul>
+              <li>
+                <strong>Performance and shader warmup:</strong> Explosions
+                caused the game to freeze the first time they rendered. I built
+                a shader warmup that runs before the match starts so effects are
+                ready when needed. While building it, I found that nothing
+                rendered while engine time was stopped, so the particles never
+                compiled. Fixing that taught me how Godot handles rendering and
+                timing.
+              </li>
+              <li>
+                <strong>Multiplayer and servers:</strong> I learned how Godot
+                multiplayer works and how a Node.js WebSocket signaling server
+                connects players through rooms, peers, and handshake messages.
+              </li>
+              <li>
+                <strong>Collaboration and web development:</strong> This was my
+                first major project with a teammate, and it let me apply the
+                semantic HTML I learned in college to a real product while
+                sharing the work through GitHub.
+              </li>
+            </ul>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/tackletanks/results.png"
+                alt="A tank battle in version 2 of Tackle Tanks"
+              />
+              <figcaption>
+                A tank battle in version 2 of Tackle Tanks
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="future">
+          <h2>Future Designs</h2>
+          <p>
+            Version 3 is still in development. Next, Ricardo and I will finish
+            the remaining abilities, then build out the game modes (team
+            deathmatch and capture the base) and the pre-match and post-match
+            screens, including leaderboards and map voting. Once everything is
+            connected, we'll run a playtest with the 15 people we already have
+            lined up, then adjust the gameplay and server list based on what
+            they find. After that, I plan to move the signaling server onto
+            Google Cloud hosting so anyone can join a game from the website.
+          </p>
+        </section>
+        <section id="links">
+          <h2>Links</h2>
+          <div class="project-links">
+            <a href="https://leechlab.github.io/Old-Tackle-Tanks/"
+              >Play / Live Demo</a
+            >
+            <a href="https://github.com/LeechLab/Old-Tackle-Tanks"
+              >Source Code</a
+            >
+            <a href="../index.html#featured-projects">More Projects</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="../JS/loadProject.js"></script>
+  </body>
+</html>

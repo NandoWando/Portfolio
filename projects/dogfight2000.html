@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dogfight 2000 | Project</title>
+    <link rel="stylesheet" href="../CSS/index.css" />
+    <link rel="stylesheet" href="../CSS/project.css" />
+  </head>
+  <body>
+    <section id="project-hero">
+      <img
+        src="../images/projects/dogfight2000/main.png"
+        alt="DOGFIGHT 2000 main screenshot"
+      />
+      <div class="container hero-text">
+        <a class="back-link" href="../index.html#featured-projects"
+          >&larr; Back to projects</a
+        >
+        <h1>DOGFIGHT 2000</h1>
+        <p class="tagline">
+          An infinite jet dogfight shooter where one F-22 Raptor fights off
+          endless waves of enemy fighters.
+        </p>
+        <div class="project-skills"></div>
+      </div>
+    </section>
+
+    <main>
+      <div class="container" id="project-content">
+        <section id="quick-facts">
+          <dl class="quick-facts">
+            <div>
+              <dt>My Roles</dt>
+              <dd>Lead Designer<br />Asset Artist<br />UI Programmer</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>Thanksgiving Break 2026 (8 days)</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>2 people</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Photoshop, PixiJS, Visual Studio Code</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Complete, planning a tutorial mode</dd>
+            </div>
+          </dl>
+        </section>
+        <section id="summary">
+          <h2>Summary</h2>
+          <p></p>
+        </section>
+
+        <section id="goals">
+          <h2>Goals &amp; Challenges</h2>
+          <div class="split">
+            <div>
+              <p>
+                Dogfight 2000 was the final project for my intro to web
+                development class (IGME 235). The assignment was to make a
+                simple game with HTML, CSS, and JavaScript, or with PixiJS.
+                Ricardo and I decided to go all out and build a full dogfight
+                game over Thanksgiving break, about 8 days. The biggest
+                challenge was the infinite parallax map. Ricardo, the gameplay
+                developer, had already added the camera (camX and camY) and the
+                player position, so I had to build the world around a moving
+                camera.
+              </p>
+              <ul>
+                <li>
+                  <strong>Infinite parallax world:</strong> Built layers of
+                  trees, mountains, and clouds that scroll at different speeds
+                  and loop forever, so the sky never ends no matter how far the
+                  player flies.
+                </li>
+                <li>
+                  <strong>Cockpit HUD and warnings:</strong> Designed the
+                  altitude, speed, and G-force readouts, hull and engine health,
+                  weapon systems, radar, and cockpit voice warnings such as pull
+                  up and terrain alarms.
+                </li>
+                <li>
+                  <strong>Rewards and score saving:</strong> Made the
+                  kill-reward system that gives the player more flares,
+                  missiles, fuel, and repairs, plus a high score saved with
+                  local storage.
+                </li>
+              </ul>
+            </div>
+            <figure class="project-figure">
+              <video
+                controls
+                autoplay
+                muted
+                loop
+                playsinline
+                src="../images/projects/dogfight2000/video.mp4"
+                type="video/mp4"
+              ></video>
+              <figcaption>
+                Combat footage to show environment, weapons, and movement.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="contributions">
+          <h2>My Contributions</h2>
+          <p>
+            I made all of the game's art, its world, and its interface. That
+            includes the jet animations, the environment assets, the infinite
+            parallax background, the HUD and warning system, the title screen,
+            the kill rewards, and the high score save system.
+          </p>
+          <br />
+          <p>
+            I made every asset in Photoshop. For the player's F-22 Raptor, I
+            used side, top, and bottom profiles and animated an 18-frame 360
+            degree roll. I then built the same animation for the enemy jet. I
+            also made the trees, clouds, and mountains for the environment.
+          </p>
+          <br />
+          <p>
+            In code, I built the infinite parallax background, with 14 tree
+            layers plus cloud layers in front of and behind the player. I made
+            the HUD, the title screen, the reward you get after each kill, and
+            the high score save system.
+          </p>
+        </section>
+
+        <section id="process">
+          <h2>Development Process</h2>
+
+          <div class="split">
+            <div>
+              <h3>Step 1: The Jets and the World</h3>
+              <p>
+                I started with the player jet, using F-22 side, top, and bottom
+                profiles and animating an 18-frame roll, then did the same for
+                the enemy jet. While Ricardo worked on the player and camera, I
+                made the environment assets. Then I built the parallax
+                background with 14 tree layers. Some layers sit in front of the
+                player and move faster, which makes it look like the jet is
+                flying through the middle of the scene. I added cloud layers the
+                same way, then added stars and shifted the background color bit
+                by bit as the player climbs toward max altitude.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/dogfight2000/develop1.png"
+                alt="Dogfight 2000 at high altitude with a darker sky"
+              />
+              <figcaption>
+                A missile hits the player's flare as the player evades enemy
+                fire.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split reverse">
+            <div>
+              <h3>Step 2: HUD, Weapons, and Polish</h3>
+              <p>
+                Next came the UI. Altitude, speed, G-force, terrain and pull up
+                warnings, hull and engine health, weapon systems, and the radar
+                all show on screen. Ricardo and I then started testing weapons
+                together. While he worked on enemy AI, I made the intro screen,
+                the reward the player gets after each kill (more flares,
+                missiles, fuel, and health), and the high score save system
+                using local storage.
+              </p>
+              <p>
+                The one hard problem was looping the parallax forever. I compare
+                the texture width to the screen width, and when a tile drifts
+                past the edge, I delete it and create a new EnvironmentTile (a
+                custom class) on the other side. The parallax itself was simple:
+                each layer's x and y is divided by a parallax variable.
+              </p>
+            </div>
+            <figure class="project-figure">
+              <img
+                src="../images/projects/dogfight2000/develop2.png"
+                alt="Dogfight 2000 title screen"
+              />
+              <figcaption>
+                The player and enemy fly past each other, trying to get a kill
+                angle.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>Tools &amp; Workflow</h2>
+          <div class="split">
+            <figure class="project-figure">
+              <img
+                src="../images/projects/dogfight2000/editor1.png"
+                alt="Editor screenshot"
+              />
+              <figcaption>
+                The game running next to main.js in VS Code
+              </figcaption>
+            </figure>
+            <div>
+              <p>
+                I made all of the art in Photoshop and wrote the game in HTML
+                and JavaScript using PixiJS. Ricardo and I wrote code in VS Code
+                and shared the project through GitHub Desktop.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="results">
+          <h2>Results</h2>
+          <p>
+            Ricardo and I finished Dogfight 2000 in about 8 days and earned a
+            great grade, and our project was the best in the class. The game was
+            first playable only through our school accounts, so we moved it to
+            our official GitHub accounts, where anyone can play it now. On
+            critique day, many classmates couldn't get into the game because
+            they weren't used to flight controls. Since Ricardo and I already
+            knew how to fly, we had missed that problem ourselves. That feedback
+            showed us we had developer bias, and it led directly to our plan for
+            a tutorial mode.
+          </p>
+        </section>
+
+        <section id="learned">
+          <h2>What I Learned</h2>
+          <ul>
+            <li>
+              <strong>Looping a parallax world:</strong> Making layers scroll at
+              different speeds was easy. Making them loop forever was the real
+              challenge. Comparing tile and screen widths, then deleting and
+              respawning tiles at the edge, taught me how to build an endless
+              world around a moving camera.
+            </li>
+            <li>
+              <strong>Developer bias:</strong> Ricardo and I knew how to fly, so
+              the controls felt easy to us. Critique day showed me that new
+              players didn't have that experience, and that you can't judge your
+              own game's difficulty.
+            </li>
+            <li>
+              <strong>Learning PixiJS:</strong> PixiJS was new to me, but
+              because I already knew JavaScript and game engines, it was quick
+              to pick up.
+            </li>
+          </ul>
+        </section>
+        <section id="future">
+          <h2>Future Designs</h2>
+          <p>
+            Based on critique day, Ricardo and I plan to add a training or
+            tutorial mode that teaches the flight controls before players face
+            enemies, so new players can learn to fly first and enjoy the
+            dogfights after.
+          </p>
+        </section>
+        <section id="links">
+          <h2>Links</h2>
+          <div class="project-links">
+            <a href="https://leechlab.github.io/Dogfight2000/"
+              >Play / Live Demo</a
+            >
+            <a href="https://github.com/LeechLab/Dogfight2000">Source Code</a>
+            <a href="../index.html#featured-projects">More Projects</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="../JS/loadProject.js"></script>
+  </body>
+</html>
