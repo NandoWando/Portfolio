@@ -58,37 +58,5 @@
       "Sculpting"
     ],
     "summary": "I modeled a detailed character asset in Blender, aiming for high-fidelity surface details while keeping the topology clean. I handled everything, from reference research and hard-surface modeling, to UV unwrapping, texture baking, and rigging, to deliver a game-ready final asset."
-  },
-  "comrades": {
-    "title": "COMRADES",
-    "role": "Sole Developer",
-    "date": "MAR 2025",
-    "imgPos": "-75px",
-    "skills": [
-      "Game Logic",
-      "UI/HUD",
-      "Godot",
-      "GDScript",
-      "Optimization",
-      "Scope",
-      "Polish"
-    ],
-    "summary": "I made a quick top-down shooter demo in Godot 4 and handled everything myself, from the game logic to the assets. I programmed the core gameplay, including smooth player movement and aiming. I also created animated reloads for each weapon, along with muzzle flashes and sound effects."
-  },
-  "eraguessr": {
-    "title": "ERA GUESSR",
-    "role": "Mobile Developer",
-    "date": "NOV 2024",
-    "imgPos": "-150px",
-    "skills": [
-      "Android",
-      "IOS",
-      "Xcode",
-      "Google API",
-      "Database",
-      "Godot",
-      "GDScript"
-    ],
-    "summary": "I developed a mobile app where players try to guess the time period of historical images and paintings. I designed and built the game logic, a global leaderboard, and the Google Custom Search JSON API integration, working in Godot, Visual Studio Code, and Xcode."
   }
 }

@@ -1,0 +1,48 @@
+#videoBackground {
+  position: absolute;
+  top: 0;
+  z-index: -1;
+  width: 100%;
+  mask-image: linear-gradient(#fff 0%, #00000000 100%);
+  filter: hue-rotate(240deg);
+}
+.split {
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+.split > img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+}
+.project-figure img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  background-color: #111;
+}
+.project-figure figcaption {
+  padding-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #999;
+}
+h1 {
+  text-align: center;
+  padding-top: 4rem;
+  padding-bottom: 7.5rem;
+  font-size: 48px;
+}
+.skill-word {
+  background-color: var(--hover-color);
+}
+.skill-word:hover {
+  background-color: #000;
+}
+.skillContainer {
+  padding: 10px 0;
+}
+.para {
+  margin-bottom: 60px;
+}
